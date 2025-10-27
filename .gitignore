@@ -1,0 +1,48 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, build output
+*.test
+*.out
+*.log
+
+# Output of the go build command
+/build/
+/bin/
+/dist/
+*.a
+
+# Vendor directory (if you use Go modules, you don't need to commit vendor/)
+vendor/
+
+# Dependency directories (for tools or module caching)
+pkg/
+.tmp/
+
+# Air related files
+.air.toml          # If you generate different configs per environment
+.tmp/              # Air’s temporary build directory
+.air/              # Sometimes Air creates this folder
+tmp/
+debug/
+
+# IDE/editor specific
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+*.iml
+
+# Environment files
+.env
+.env.*
+
+# OS specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
